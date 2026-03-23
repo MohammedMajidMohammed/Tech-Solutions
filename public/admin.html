@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Solutions | Admin Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css"> <!-- Reuse base styles -->
+    <link rel="stylesheet" href="css/admin.css"> <!-- Specific logic -->
+</head>
+<body class="dark-mode admin-bg">
+
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <aside class="admin-sidebar glass-effect">
+            <div class="sidebar-header">
+                <h2>Admin <span class="accent-color">Panel</span></h2>
+            </div>
+            
+            <div id="auth-section" class="auth-section">
+                <input type="password" id="admin-code" placeholder="أدخل رمز الأدمن..." class="form-input">
+                <button id="login-btn" class="btn btn-primary w-100">تسجيل الدخول</button>
+            </div>
+
+            <div id="active-chats-section" class="active-chats-section hidden">
+                <h3>المحادثات النشطة</h3>
+                <ul id="user-list" class="user-list">
+                    <!-- Dynamic user list items here -->
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="admin-main">
+            <div id="chat-dashboard" class="chat-dashboard hidden">
+                <div class="dashboard-header glass-effect">
+                    <h3 id="current-chat-title">اختر محدثة للرد عليها</h3>
+                </div>
+                
+                <div id="admin-chat-messages" class="admin-chat-messages glass-effect">
+                    <!-- Messages go here -->
+                </div>
+
+                <div class="admin-chat-input glass-effect">
+                    <input type="text" id="admin-reply-input" placeholder="اكتب ردك هنا..." disabled>
+                    <button id="admin-send-btn" class="btn btn-primary" disabled><i class="fas fa-paper-plane"></i> إرسال</button>
+                </div>
+            </div>
+            
+            <div id="welcome-message" class="welcome-message">
+                <i class="fas fa-shield-alt tech-icon"></i>
+                <h2>لوحة التحكم الخاصة بك</h2>
+                <p>يرجى تسجيل الدخول للوصول إلى رسائل العملاء والرد عليها مباشرة.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

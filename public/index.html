@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Solutions | عالم التقنية الفائقة</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Chat CSS -->
+    <link rel="stylesheet" href="css/chat.css">
+</head>
+<body class="dark-mode">
+
+    <!-- Premium Background (Fixed and Safe) -->
+    <div class="site-bg"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar glass-effect">
+        <div class="nav-container">
+            <!-- direction: ltr forces Tech Solutions to read correctly left-to-right -->
+            <a href="#" class="logo" dir="ltr" style="display:inline-block;">
+                <span class="logo-text">Tech <span class="accent-gradient">Solutions</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="#home">الرئيسية</a>
+                <a href="#services">خدماتنا</a>
+                <a href="#features">لماذا نحن</a>
+                <a href="#contact">تواصل معنا</a>
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero safe-fade">
+            <div class="hero-content">
+                <div class="badge neon-border">رواد التحول الرقمي</div>
+                <h1 class="hero-title">ارتقِ بأعمالك نحو <br><span class="accent-gradient">المستقبل القوي</span></h1>
+                <p class="hero-subtitle">نوفر لك أحدث التقنيات لنقل عملك إلى مستوى احترافي غير مسبوق. مشاريع تخرج، أنظمة متكاملة، وتطبيقات فاخرة.</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary glow-btn">خدماتنا الخرافية <i class="fas fa-arrow-left"></i></a>
+                    <a href="#contact" class="btn btn-outline neon-border">ابدأ مشروعك الآن</a>
+                </div>
+                
+                <div class="hero-stats glass-panel">
+                    <div class="stat"><span class="accent-gradient">+100</span>مشروع فخم</div>
+                    <div class="stat"><span class="accent-gradient">100%</span>ضمان الجودة</div>
+                    <div class="stat"><span class="accent-gradient">24/7</span>دعم تقني مستمر</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services safe-fade">
+            <div class="section-header">
+                <h2>خدمات برمجية <span class="accent-gradient">متكاملة وأسطورية</span></h2>
+                <p>حلول تقنية قوية مبنية بأحدث معايير البرمجة العالمية لضمان تفوقك الدائم.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card super-glass">
+                    <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>مشاريع تخرج عملاقة</h3>
+                    <p>تنفيذ مشاريع تخرج احترافية بمختلف التقنيات الحديثة (IoT - AI - Web - Mobile - Power Bi) لضمان المركز الأول.</p>
+                    <div class="tech-tags">
+                        <span>AI</span><span>IoT</span><span>Web</span>
+                    </div>
+                </div>
+                <div class="service-card super-glass">
+                    <div class="service-image" style="margin-bottom: 1.5rem;">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Mobile App" style="max-width: 150px; border-radius: 16px; box-shadow: 0 0 25px rgba(0,240,255,0.4);" />
+                    </div>
+                    <h3>تطبيقات Flutter مذهلة</h3>
+                    <p>تطوير تطبيقات هواتف ذكية (iOS & Android) سريعة، جذابة بلون داكن فخم جداً، وعالية الأداء.</p>
+                    <div class="tech-tags">
+                        <span>iOS</span><span>Android</span><span>UI/UX</span>
+                    </div>
+                </div>
+                <div class="service-card super-glass">
+                    <div class="service-icon"><i class="fas fa-server"></i></div>
+                    <h3>أنظمة إدارة خرافية</h3>
+                    <p>برمجة أنظمة متكاملة واحترافية لإدارة (الصيدليات - الكافيهات - الشركات) لتسهيل عملك وزيادة الإنتاجية بسرعة البرق.</p>
+                    <div class="tech-tags">
+                        <span>Node</span><span>React</span><span>SQL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Us Section (Features) -->
+        <section id="features" class="features safe-fade">
+            <div class="section-header">
+                <h2>لماذا تختار <span class="accent-gradient">Tech Solutions</span>؟</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item super-glass">
+                    <div class="feat-icon-wrap"><i class="fas fa-rocket"></i></div>
+                    <div class="feature-text">
+                        <h3>سرعة فائقة</h3>
+                        <p>برمجة فائقة السرعة تتحمل أقصى ضغوط الاستخدام وتحقق أداء 100% بدون إبطاء.</p>
+                    </div>
+                </div>
+                <div class="feature-item super-glass">
+                    <div class="feat-icon-wrap"><i class="fas fa-shield-alt"></i></div>
+                    <div class="feature-text">
+                        <h3>أمان متكامل</h3>
+                        <p>تشفير متكامل لقواعد البيانات والأنظمة لضمان أعلى مستويات الحماية.</p>
+                    </div>
+                </div>
+                <div class="feature-item super-glass">
+                    <div class="feat-icon-wrap"><i class="fas fa-code"></i></div>
+                    <div class="feature-text">
+                        <h3>بنية هندسية فاخرة</h3>
+                        <p>بنية مرنة وقابلة للتطوير المستمر تجعل مشروعك يعيش لسنوات بتفوق.</p>
+                    </div>
+                </div>
+                <div class="feature-item super-glass">
+                    <div class="feat-icon-wrap"><i class="fas fa-headset"></i></div>
+                    <div class="feature-text">
+                        <h3>دعم تقني فوري</h3>
+                        <p>نبقى بجانبك لضمان نجاح رؤيتك وحل الأخطاء باحترافية وسرعة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="footer safe-fade">
+        <div class="footer-content">
+            <h2>لنبدأ ببناء تحفتك <span class="accent-gradient">التقنية الفخمة</span></h2>
+            <div class="social-links">
+                <a href="https://wa.me/201552012004" target="_blank" class="social-btn whatsapp glow-btn">
+                    <i class="fab fa-whatsapp"></i> تواصل واتساب
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61579488345600" target="_blank" class="social-btn facebook glow-btn">
+                    <i class="fab fa-facebook-f"></i> لنتواصل عبر فيسبوك
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 <strong>Tech Solutions</strong>. جميع الحقوق محفوظة للتميز التقني المذهل.</p>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div id="chat-widget" class="chat-widget">
+        <div id="chat-button" class="chat-button pulse glow-btn">
+            <i class="fas fa-robot"></i>
+        </div>
+        <div id="chat-window" class="chat-window super-glass hidden">
+            <div class="chat-header">
+                <div class="chat-title">
+                    <span class="status-indicator online"></span>
+                    دعم Tech Solutions الذكي
+                </div>
+                <button id="close-chat" class="close-btn"><i class="fas fa-times"></i></button>
+            </div>
+            <div id="chat-messages" class="chat-messages dark-scroll">
+                <div class="message bot">
+                    <div class="msg-bubble bot-bubble">مرحباً بك! نحن هنا لتحويل أفكارك إلى واقع تقني قوي. كيف يمكنني إبهارك اليوم؟ ✨</div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="اكتب رسالتك وسنرد فوراً..." autocomplete="off">
+                <button id="send-btn" class="glow-txt-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/chat.js"></script>
+</body>
+</html>
